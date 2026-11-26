@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dorm Judge</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#07070d;--glass:rgba(255,255,255,.045);--glass2:rgba(255,255,255,.08);--line:rgba(255,255,255,.1);
+  --txt:#eeecff;--mut:#8f8cae;--a:#8b5cf6;--b:#22d3ee;--c:#f472b6;--ok:#34d399;--bad:#fb7185;--warn:#fbbf24;
+  --font:'Space Grotesk',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0}
+html{color-scheme:dark}
+body{background:var(--bg);color:var(--txt);font-family:var(--font);min-height:100vh;overflow-x:hidden}
+/* aurora background */
+.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;background:var(--bg)}
+.aurora i{position:absolute;width:55vmax;height:55vmax;border-radius:50%;filter:blur(90px);opacity:.38;animation:drift 22s ease-in-out infinite alternate}
+.aurora i:nth-child(1){background:var(--a);top:-20vmax;left:-15vmax}
+.aurora i:nth-child(2){background:var(--b);bottom:-25vmax;right:-15vmax;animation-delay:-8s;opacity:.28}
+.aurora i:nth-child(3){background:var(--c);top:30vh;left:40vw;width:35vmax;height:35vmax;animation-delay:-14s;opacity:.18}
+@keyframes drift{to{transform:translate(8vmax,6vmax) scale(1.15)}}
+.aurora:after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:26px 26px;mask-image:radial-gradient(circle at 50% 30%,#000 0,transparent 75%)}
+
+.glass{background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-radius:20px}
+.grad{background:linear-gradient(100deg,var(--b),var(--a) 50%,var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+button,input,textarea,select{font:inherit;color:inherit}
+code{font-family:var(--mono);background:var(--glass2);padding:2px 7px;border-radius:6px;font-size:.85em}
+
+/* buttons */
+.btn{border:1px solid var(--line);background:var(--glass2);padding:10px 16px;border-radius:12px;cursor:pointer;transition:.2s;font-weight:500;font-size:.92rem;display:inline-flex;align-items:center;gap:8px}
+.btn:hover{border-color:rgba(255,255,255,.3);transform:translateY(-1px)}
+.btn:active{transform:none}
+.btn.primary{background:linear-gradient(120deg,var(--a),var(--b));border:0;color:#050510;font-weight:700;box-shadow:0 8px 28px -8px var(--a)}
+.btn.primary:hover{box-shadow:0 10px 34px -6px var(--b)}
+.btn.danger{color:var(--bad);border-color:rgba(251,113,133,.35)}
+.btn.sm{padding:6px 11px;font-size:.82rem;border-radius:9px}
+.btn:disabled{opacity:.45;pointer-events:none}
+
+/* inputs */
+input,textarea,select{width:100%;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:12px;padding:12px 14px;outline:0;transition:.2s}
+input:focus,textarea:focus,select:focus{border-color:var(--b);box-shadow:0 0 0 3px rgba(34,211,238,.15)}
+textarea{resize:vertical;min-height:90px}
+label.f{display:block;font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);margin:14px 0 6px}
+
+/* login */
+.login-wrap{min-height:100vh;display:grid;place-items:center;padding:20px}
+.login{width:min(440px,100%);padding:44px 34px;text-align:center;animation:rise .7s cubic-bezier(.2,.8,.2,1)}
+.login .logo{font-size:3rem;filter:drop-shadow(0 0 22px var(--a))}
+.login h1{font-size:2.8rem;letter-spacing:-.03em;margin:6px 0}
+.login .sub{color:var(--mut);margin-bottom:28px}
+.login form{display:grid;gap:12px}
+.login input{text-align:center;font-family:var(--mono);letter-spacing:.06em;font-size:1.05rem}
+.login .hint{margin-top:22px;color:var(--mut);font-size:.85rem;line-height:1.9}
+@keyframes rise{from{opacity:0;transform:translateY(24px) scale(.98)}}
+
+/* app */
+.shell{max-width:1060px;margin:0 auto;padding:22px 20px 80px}
+header.top{display:flex;align-items:center;gap:14px;padding:12px 16px;position:sticky;top:12px;z-index:20;margin-bottom:26px}
+.brand{font-weight:700;font-size:1.25rem;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
+.spacer{flex:1}
+.chip{display:flex;align-items:center;gap:9px;padding:6px 12px 6px 7px;border-radius:99px;background:var(--glass2);border:1px solid var(--line);font-family:var(--mono);font-size:.82rem}
+.avatar{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:.72rem;font-weight:700;color:#050510;background:linear-gradient(135deg,var(--b),var(--c))}
+.role{font-size:.66rem;padding:2px 7px;border-radius:99px;text-transform:uppercase;letter-spacing:.08em;font-family:var(--font);font-weight:700}
+.role.admin{background:rgba(244,114,182,.18);color:var(--c)}
+.role.student{background:rgba(34,211,238,.15);color:var(--b)}
+
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:22px}
+.stat{padding:18px 20px;position:relative;overflow:hidden}
+.stat b{font-size:2.1rem;letter-spacing:-.03em;display:block}
+.stat span{color:var(--mut);font-size:.82rem;text-transform:uppercase;letter-spacing:.09em}
+.stat:after{content:"";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:var(--g,var(--a));opacity:.25;filter:blur(24px)}
+
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.toolbar .search{flex:1;min-width:180px}
+.seg{display:flex;background:rgba(0,0,0,.3);border:1px solid var(--line);border-radius:12px;padding:3px}
+.seg button{background:0;border:0;padding:7px 14px;border-radius:9px;cursor:pointer;color:var(--mut);font-weight:500}
+.seg button.on{background:var(--glass2);color:var(--txt)}
+
+.list{display:grid;gap:12px}
+.card{padding:18px 20px;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;transition:.25s;animation:rise .5s both}
+.card:hover{transform:translateY(-3px);border-color:rgba(139,92,246,.6);box-shadow:0 14px 40px -18px var(--a)}
+.uid{font-family:var(--mono);color:var(--mut);font-size:.85rem;background:rgba(0,0,0,.35);border-radius:10px;padding:8px 10px}
+.card h3{font-size:1.08rem;font-weight:600;letter-spacing:-.01em;margin-bottom:3px}
+.meta{color:var(--mut);font-size:.84rem;font-family:var(--mono)}
+.pill{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:5px 11px;border-radius:99px;display:inline-flex;align-items:center;gap:6px}
+.pill:before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;box-shadow:0 0 10px currentColor}
+.pill.open{color:var(--ok);background:rgba(52,211,153,.12)}
+.pill.closed{color:var(--bad);background:rgba(251,113,133,.12)}
+.subs{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.empty{text-align:center;color:var(--mut);padding:60px 0}
+
+/* drawer + modal */
+.scrim{position:fixed;inset:0;background:rgba(3,3,10,.6);backdrop-filter:blur(4px);z-index:40;animation:fade .25s}
+@keyframes fade{from{opacity:0}}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(620px,100%);z-index:50;overflow-y:auto;padding:26px;background:rgba(12,11,24,.92);border-left:1px solid var(--line);animation:slide .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes slide{from{transform:translateX(40px);opacity:0}}
+.drawer h2{font-size:1.6rem;letter-spacing:-.02em;margin:14px 0 6px}
+.drawer .body{color:#cfcce8;line-height:1.6;margin:14px 0 18px;white-space:pre-wrap;word-break:break-word}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.x{background:0;border:0;color:var(--mut);font-size:1.6rem;cursor:pointer;margin-left:auto;line-height:1}
+.x:hover{color:var(--txt)}
+h4.sec{margin:28px 0 12px;font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mut)}
+.cm{padding:14px 16px;border-radius:16px;background:var(--glass);border:1px solid var(--line);margin-bottom:10px;animation:rise .4s both}
+.cm.sol{border-color:rgba(52,211,153,.5);background:linear-gradient(160deg,rgba(52,211,153,.09),transparent)}
+.cm .h{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.cm .h .meta{flex:1}
+.cm p{line-height:1.55;word-break:break-word;white-space:pre-wrap}
+.badge{font-size:.68rem;font-weight:700;color:var(--ok);background:rgba(52,211,153,.14);padding:3px 9px;border-radius:99px;letter-spacing:.07em}
+.votes{display:flex;align-items:center;gap:8px;margin-top:12px}
+.votes b{font-family:var(--mono);color:var(--ok)}
+.toggle{display:flex;align-items:center;gap:9px;cursor:pointer;color:var(--mut);font-size:.9rem;user-select:none}
+.toggle input{width:auto}
+.note{padding:12px 14px;border-radius:12px;background:rgba(251,191,36,.08);border:1px solid rgba(251,191,36,.3);color:var(--warn);font-size:.88rem}
+
+.modal{position:fixed;z-index:50;left:50%;top:50%;transform:translate(-50%,-50%);width:min(520px,calc(100% - 28px));max-height:90vh;overflow-y:auto;padding:28px;background:rgba(12,11,24,.95);animation:pop .3s cubic-bezier(.2,.8,.2,1)}
+@keyframes pop{from{opacity:0;transform:translate(-50%,-46%) scale(.97)}}
+.modal h2{margin-bottom:6px;letter-spacing:-.02em}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tabs{display:flex;gap:6px;margin:14px 0 4px}
+
+/* toasts */
+#toasts{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);z-index:99;display:grid;gap:10px;width:min(440px,calc(100% - 28px))}
+.toast{padding:13px 16px;border-radius:14px;background:rgba(14,13,28,.96);border:1px solid var(--line);border-left:4px solid var(--b);box-shadow:0 18px 50px -12px #000;animation:rise .35s both;font-size:.93rem}
+.toast.ok{border-left-color:var(--ok)}.toast.bad{border-left-color:var(--bad)}.toast.warn{border-left-color:var(--warn)}
+
+@media(max-width:640px){
+  .stats{grid-template-columns:1fr 1fr 1fr}.stat b{font-size:1.5rem}.stat{padding:14px}
+  .card{grid-template-columns:1fr auto}.card .uid{display:none}
+  .chip .roll{display:none}.two{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="aurora"><i></i><i></i><i></i></div>
+<div id="root"></div>
+<div id="layer"></div>
+<div id="toasts"></div>
+
+<script>
+const $ = s => document.querySelector(s);
+const enc = encodeURIComponent;
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const S = { roll:null, role:null, issues:[], filter:'all', q:'' };
+
+/* ---------- API ---------- */
+async function api(method, path, body){
+  try{
+    const r = await fetch('/api'+path, { method, headers: body ? {'Content-Type':'application/json'} : {}, body: body ? JSON.stringify(body) : undefined });
+    const t = await r.text(); let data = null;
+    try{ data = t ? JSON.parse(t) : null }catch{ data = t }
+    return { ok:r.ok, status:r.status, data };
+  }catch(e){ return { ok:false, status:0, data:{detail:'Cannot reach the UI server.'} } }
+}
+function errMsg(d){
+  if(!d) return 'Something went wrong';
+  if(typeof d === 'string') return d;
+  if(typeof d.detail === 'string') return d.detail;
+  if(Array.isArray(d.detail)) return d.detail.map(x => (x.loc||[]).slice(1).join('.') + ': ' + x.msg).join(' · ');
+  return JSON.stringify(d);
+}
+function toast(msg, type='info'){
+  const el = document.createElement('div'); el.className = 'toast ' + type; el.textContent = msg;
+  $('#toasts').appendChild(el); setTimeout(() => el.remove(), 4200);
+}
+/* turns any API reply into a toast */
+function report(r){
+  if(!r.ok){ toast(errMsg(r.data), 'bad'); return false }
+  const s = typeof r.data === 'string' ? r.data : (r.data && r.data.created ? `Created ${r.data.role} ${r.data.created}` : 'Done');
+  const soft = /already|not voted/i.test(s);
+  toast(s, soft ? 'warn' : 'ok'); return !soft;
+}
+const A = () => S.role === 'admin' ? '/admin' : '';
+const initials = r => esc(String(r).slice(0,2).toUpperCase());
+
+/* ---------- login ---------- */
+function renderLogin(){
+  $('#root').innerHTML = `
+  <div class="login-wrap"><div class="login glass">
+    <div class="logo">⚖️</div>
+    <h1>Dorm <span class="grad">Judge</span></h1>
+    <p class="sub">Raise it. Rally behind it. Get it fixed.</p>
+    <form id="lf"><input id="roll" placeholder="your roll number" autocomplete="off" spellcheck="false" autofocus>
+    <button class="btn primary" style="justify-content:center">Enter →</button></form>
+    <div class="hint">Try <code>IC2026006</code> as a student<br>or <code>EXT001</code> as an admin</div>
+  </div></div>`;
+  $('#lf').onsubmit = async e => { e.preventDefault(); login($('#roll').value) };
+}
+async function login(roll){
+  roll = roll.trim(); if(!roll) return;
+  /* side-effect-free probe: asks an admin-only endpoint about a non-existent issue */
+  const r = await api('PATCH', `/admin/subscribe?roll=${enc(roll)}&uid=-1`);
+  if(r.status === 403) S.role = 'student';
+  else if(r.status === 404 && r.data && r.data.detail === 'Issue does not exist') S.role = 'admin';
+  else return toast(r.status === 404 ? 'That roll number is not registered. Ask an admin to add you.' : errMsg(r.data), 'bad');
+  S.roll = roll; try{ sessionStorage.setItem('dj', JSON.stringify({roll, role:S.role})) }catch{}
+  renderApp();
+}
+function logout(){ try{ sessionStorage.removeItem('dj') }catch{}; S.roll = S.role = null; closeLayer(); renderLogin() }
+
+/* ---------- app shell ---------- */
+function renderApp(){
+  $('#root').innerHTML = `
+  <div class="shell">
+    <header class="top glass">
+      <div class="brand"><span style="font-size:1.4rem">⚖️</span> Dorm <span class="grad">Judge</span></div>
+      <div class="spacer"></div>
+      ${S.role==='admin' ? '<button class="btn sm" id="usersBtn">👥 Users</button>' : ''}
+      <div class="chip"><span class="avatar">${initials(S.roll)}</span><span class="roll">${esc(S.roll)}</span><span class="role ${S.role}">${S.role}</span></div>
+      <button class="btn sm" id="outBtn">Log out</button>
+    </header>
+    <div class="stats">
+      <div class="stat glass" style="--g:var(--b)"><b id="sAll">–</b><span>Issues</span></div>
+      <div class="stat glass" style="--g:var(--ok)"><b id="sOpen">–</b><span>Open</span></div>
+      <div class="stat glass" style="--g:var(--bad)"><b id="sClosed">–</b><span>Closed</span></div>
+    </div>
+    <div class="toolbar">
+      <input class="search" id="q" placeholder="Search issues…" value="${esc(S.q)}">
+      <div class="seg" id="seg">
+        ${['all','open','closed'].map(f => `<button data-f="${f}" class="${S.filter===f?'on':''}">${f[0].toUpperCase()+f.slice(1)}</button>`).join('')}
+      </div>
+      ${S.role==='student' ? '<button class="btn primary" id="newBtn">＋ Raise issue</button>' : ''}
+    </div>
+    <div class="list" id="list"></div>
+  </div>`;
+  $('#outBtn').onclick = logout;
+  if($('#usersBtn')) $('#usersBtn').onclick = usersModal;
+  if($('#newBtn')) $('#newBtn').onclick = newIssueModal;
+  $('#q').oninput = e => { S.q = e.target.value; renderList() };
+  $('#seg').onclick = e => { const f = e.target.dataset.f; if(!f) return; S.filter = f; [...$('#seg').children].forEach(b => b.classList.toggle('on', b.dataset.f===f)); renderList() };
+  loadIssues();
+}
+async function loadIssues(){
+  const r = await api('GET', A()+'/view_issues');
+  if(!r.ok) return toast(errMsg(r.data), 'bad');
+  S.issues = r.data;
+  $('#sAll').textContent = S.issues.length;
+  $('#sOpen').textContent = S.issues.filter(i => i.status==='open').length;
+  $('#sClosed').textContent = S.issues.filter(i => i.status==='closed').length;
+  renderList();
+}
+function renderList(){
+  const q = S.q.toLowerCase();
+  const items = S.issues.filter(i => (S.filter==='all' || i.status===S.filter) && (!q || (i.title+i.author+i.uid).toLowerCase().includes(q))).sort((a,b) => b.uid - a.uid);
+  $('#list').innerHTML = items.length ? items.map((i,n) => `
+    <article class="card glass" data-uid="${i.uid}" style="animation-delay:${Math.min(n,10)*45}ms">
+      <div class="uid">#${i.uid}</div>
+      <div><h3>${esc(i.title)}</h3><div class="meta">by ${esc(i.author)}</div></div>
+      <div class="subs"><span class="pill ${esc(i.status)}">${esc(i.status)}</span><span class="meta">🔔 ${i.subs_count}</span></div>
+    </article>`).join('') : '<div class="empty">No issues match. Peaceful dorm. 🕊️</div>';
+  $('#list').onclick = e => { const c = e.target.closest('.card'); if(c) openIssue(+c.dataset.uid) };
+}
+
+/* ---------- layers ---------- */
+function closeLayer(){ $('#layer').innerHTML = '' }
+function modal(html){
+  $('#layer').innerHTML = `<div class="scrim" id="scrim"></div><div class="modal glass">${html}</div>`;
+  $('#scrim').onclick = closeLayer;
+}
+document.addEventListener('keydown', e => { if(e.key === 'Escape') closeLayer() });
+
+/* ---------- issue drawer ---------- */
+async function openIssue(uid){
+  const [i, c] = await Promise.all([ api('GET', `${A()}/view_issues/${uid}`), api('GET', `${A()}/view_comments/${uid}`) ]);
+  if(!i.ok) return toast(errMsg(i.data), 'bad');
+  const is = i.data, cs = c.ok ? c.data : [], open = is.status === 'open', admin = S.role === 'admin';
+  $('#layer').innerHTML = `<div class="scrim" id="scrim"></div>
+  <aside class="drawer">
+    <div class="row"><span class="uid">#${is.uid}</span><span class="pill ${esc(is.status)}">${esc(is.status)}</span><button class="x" id="cx">×</button></div>
+    <h2>${esc(is.title)}</h2>
+    <div class="meta">raised by ${esc(is.author)} · 🔔 ${is.subs_count} subscribed</div>
+    <div class="body">${is.body ? esc(is.body) : '<span class="meta">(no description)</span>'}</div>
+    <div class="row">
+      <button class="btn sm" data-act="sub">🔔 Subscribe</button>
+      ${admin ? `<button class="btn sm" data-act="status">${open ? '🔒 Close issue' : '🔓 Reopen issue'}</button>
+                 <button class="btn sm danger" data-act="del">🗑 Delete</button>` : ''}
+    </div>
+    <h4 class="sec">Discussion · ${cs.length}</h4>
+    <div id="cms">${cs.map((m,n) => `
+      <div class="cm ${m.solution?'sol':''}" style="animation-delay:${n*40}ms">
+        <div class="h"><span class="avatar">${initials(m.roll)}</span><span class="meta">${esc(m.roll)} · #${m.comment_no}</span>${m.solution?'<span class="badge">✓ PROPOSED SOLUTION</span>':''}</div>
+        <p>${esc(m.body) || '<span class="meta">(empty)</span>'}</p>
+        ${m.solution ? `<div class="votes"><b>▲ ${m.votes_count ?? 0}</b>
+          ${S.role==='student' ? `<button class="btn sm" data-act="vote" data-c="${m.comment_no}">Vote</button><button class="btn sm" data-act="unvote" data-c="${m.comment_no}">Unvote</button>` : ''}</div>` : ''}
+      </div>`).join('') || '<div class="meta">No comments yet.</div>'}</div>
+    <h4 class="sec">Add to the discussion</h4>
+    ${open ? `<textarea id="cb" placeholder="Write a comment (min 5 characters)…"></textarea>
+      <div class="row" style="margin-top:12px"><label class="toggle"><input type="checkbox" id="cs"> Mark as solution</label><span class="spacer"></span>
+      <button class="btn primary sm" data-act="comment">Post comment</button></div>`
+      : '<div class="note">This issue is closed. Commenting, voting and subscribing are disabled until it is reopened.</div>'}
+  </aside>`;
+  $('#scrim').onclick = closeLayer; $('#cx').onclick = closeLayer;
+  $('.drawer').onclick = async e => {
+    const b = e.target.closest('[data-act]'); if(!b) return;
+    const act = b.dataset.act, roll = enc(S.roll);
+    let r;
+    if(act === 'sub') r = await api('PATCH', S.role==='admin' ? `/admin/subscribe?roll=${roll}&uid=${uid}` : `/subscribe?roll=${roll}&uid=${uid}`);
+    else if(act === 'vote' || act === 'unvote') r = await api('PATCH', `/${act}/${roll}/${uid}/${b.dataset.c}`);
+    else if(act === 'comment'){
+      const body = $('#cb').value, solution = $('#cs').checked;
+      r = await api('POST', S.role==='admin' ? '/admin/post_comment' : '/post_comment', { roll:S.roll, uid, solution, body });
+    }
+    else if(act === 'status') r = await api('PATCH', `/set_issue_status/${uid}?roll=${roll}&status=${open?'closed':'open'}`);
+    else if(act === 'del'){
+      if(!confirm(`Delete issue #${uid} and all its comments? This cannot be undone.`)) return;
+      r = await api('DELETE', `/delete_issue/${uid}?roll=${roll}`);
+      if(r.ok){ toast(`Issue #${uid} deleted`, 'ok'); closeLayer(); return loadIssues() }
+    }
+    if(report(r)){ await loadIssues(); openIssue(uid) } else if(r.ok) { openIssue(uid) }
+  };
+}
+
+/* ---------- new issue ---------- */
+function newIssueModal(){
+  modal(`<h2>Raise an <span class="grad">issue</span></h2><div class="meta">Be specific. Others can subscribe and vote on fixes.</div>
+    <label class="f">Title</label><input id="nt" maxlength="100" placeholder="e.g. Flush not working in B-block">
+    <label class="f">Details</label><textarea id="nb" placeholder="What's happening? Where? Since when?"></textarea>
+    <div class="row" style="margin-top:18px;justify-content:flex-end"><button class="btn" id="nc">Cancel</button><button class="btn primary" id="ns">Post issue</button></div>`);
+  $('#nc').onclick = closeLayer;
+  $('#ns').onclick = async () => {
+    const r = await api('POST', '/post_issue', { title:$('#nt').value, roll:S.roll, body:$('#nb').value });
+    if(r.ok){ toast(`Issue #${r.data.uid} raised`, 'ok'); closeLayer(); loadIssues() } else toast(errMsg(r.data), 'bad');
+  };
+}
+
+/* ---------- admin: users ---------- */
+function usersModal(){
+  modal(`<h2>Manage <span class="grad">users</span></h2>
+    <label class="f">Create user</label>
+    <div class="two"><select id="ur"><option>Student</option><option>Admin</option></select><input id="uroll" placeholder="roll number"></div>
+    <input id="un" placeholder="name (admins only)" style="margin-top:10px">
+    <div class="row" style="margin-top:12px"><button class="btn primary sm" id="uc">Create user</button></div>
+    <hr style="border:0;border-top:1px solid var(--line);margin:26px 0 4px">
+    <label class="f">Ban / unban a student</label>
+    <input id="br" placeholder="student roll number">
+    <div class="row" style="margin-top:12px"><button class="btn danger sm" id="bb">🚫 Ban</button><button class="btn sm" id="bu">Unban</button></div>`);
+  $('#uc').onclick = async () => report(await api('POST', '/create_user', { calling_user_roll:S.roll, roll:$('#uroll').value.trim(), role:$('#ur').value, name:$('#un').value.trim() || 'Admin' }));
+  const ban = async v => report(await api('PATCH', `/set_ban/${enc($('#br').value.trim())}?roll=${enc(S.roll)}&banned=${v}`));
+  $('#bb').onclick = () => ban(true); $('#bu').onclick = () => ban(false);
+}
+
+/* ---------- boot ---------- */
+(function(){
+  try{ const s = JSON.parse(sessionStorage.getItem('dj')); if(s && s.roll){ S.roll = s.roll; S.role = s.role; return renderApp() } }catch{}
+  renderLogin();
+})();
+</script>
+</body>
+</html>
