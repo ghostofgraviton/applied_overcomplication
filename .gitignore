@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+admins.json
+auth.json
+comments.json
+issues.json
+students.json
