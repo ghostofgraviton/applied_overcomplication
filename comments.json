@@ -1,0 +1,653 @@
+[
+  {
+    "roll": "IC2026006",
+    "uid": 0,
+    "body": "Readywire captive portal is timing out on 3rd floor Bhaskara block since 9 PM. Both Wi-Fi and LAN drop packets every few minutes.",
+    "solution": false,
+    "comment_no": 1,
+    "votes": []
+  },
+  {
+    "roll": "IC2026001",
+    "uid": 0,
+    "body": "Same issue on 3rd floor west wing. Pinging 1.1.1.1 shows 40% packet loss.",
+    "solution": false,
+    "comment_no": 2,
+    "votes": []
+  },
+  {
+    "roll": "EXT001",
+    "uid": 0,
+    "body": "Reset the 3rd floor distribution switch and escalated the lease pool exhaustion to Readywire NOC. Reconnect after 10 minutes.",
+    "solution": true,
+    "comment_no": 3,
+    "votes": [
+      "IC2026057",
+      "IC2026117",
+      "BC2026033",
+      "IC2026072",
+      "IC2026002",
+      "BC2026079",
+      "IC2026041",
+      "BC2026062"
+    ]
+  },
+  {
+    "roll": "BC2026029",
+    "uid": 0,
+    "body": "Working better now on LAN, Wi-Fi still drops occasionally.",
+    "solution": false,
+    "comment_no": 4,
+    "votes": []
+  },
+  {
+    "roll": "IC2026014",
+    "uid": 1,
+    "body": "The solar + electric backup geyser in the 2nd floor east washroom trips the MCB within 2 minutes of switching on.",
+    "solution": false,
+    "comment_no": 1,
+    "votes": []
+  },
+  {
+    "roll": "IC2026022",
+    "uid": 1,
+    "body": "Confirmed this morning, had to use 1st floor washroom.",
+    "solution": false,
+    "comment_no": 2,
+    "votes": []
+  },
+  {
+    "roll": "EXT004",
+    "uid": 1,
+    "body": "Electrician inspected the heating element\u2014insulation is worn out. Replacement coil ordered and scheduled for tomorrow 11 AM.",
+    "solution": true,
+    "comment_no": 3,
+    "votes": [
+      "BC2026024",
+      "IC2026076",
+      "BC2026043"
+    ]
+  },
+  {
+    "roll": "BC2026029",
+    "uid": 2,
+    "body": "Laundry room machine #2 on the ground floor stops mid-rinse with an E2 error and leaves water standing in the drum.",
+    "solution": false,
+    "comment_no": 1,
+    "votes": []
+  },
+  {
+    "roll": "IC2026052",
+    "uid": 2,
+    "body": "Happened to my load yesterday too. Had to manually drain from the bottom flap.",
+    "solution": false,
+    "comment_no": 2,
+    "votes": []
+  },
+  {
+    "roll": "IC2026033",
+    "uid": 2,
+    "body": "Cleaned the lint filter at the bottom right\u2014found two coins and a sock blocking the impeller. Works fine on quick wash now.",
+    "solution": true,
+    "comment_no": 3,
+    "votes": [
+      "IC2026099",
+      "IC2026070",
+      "BC2026046",
+      "BC2026060",
+      "BC2026025",
+      "IC2026057",
+      "BC2026059",
+      "IC2026084",
+      "IC2026015"
+    ]
+  },
+  {
+    "roll": "EXT006",
+    "uid": 2,
+    "body": "Thanks for flagging, technician will do a full pump flush on Friday.",
+    "solution": false,
+    "comment_no": 4,
+    "votes": []
+  },
+  {
+    "roll": "IC2026052",
+    "uid": 3,
+    "body": "The Kent cooler near room 412 has been dispensing room-temperature water since Tuesday and the filter indicator is blinking red.",
+    "solution": false,
+    "comment_no": 1,
+    "votes": []
+  },
+  {
+    "roll": "BC2026015",
+    "uid": 3,
+    "body": "Please prioritize this, 3rd floor cooler is also low on pressure.",
+    "solution": false,
+    "comment_no": 2,
+    "votes": []
+  },
+  {
+    "roll": "EXT005",
+    "uid": 3,
+    "body": "Compressor relay was loose and RO membrane is due for change. AMC vendor is scheduled for 3 PM today.",
+    "solution": true,
+    "comment_no": 3,
+    "votes": [
+      "BC2026013",
+      "BC2026009",
+      "IC2026024",
+      "BC2026078"
+    ]
+  },
+  {
+    "roll": "IC2026001",
+    "uid": 4,
+    "body": "Stall #3 flush handle in 1st floor washroom is stuck halfway and water has been running nonstop since last night.",
+    "solution": false,
+    "comment_no": 1,
+    "votes": []
+  },
+  {
+    "roll": "EXT004",
+    "uid": 4,
+    "body": "Plumber replaced the internal siphon washer and tightened the angle cock. Leak has stopped completely.",
+    "solution": true,
+    "comment_no": 2,
+    "votes": [
+      "IC2026100",
+      "IC2026099",
+      "BC2026035"
+    ]
+  },
+  {
+    "roll": "IC2026001",
+    "uid": 4,
+    "body": "Checked just now, working properly. Thanks!",
+    "solution": false,
+    "comment_no": 3,
+    "votes": []
+  },
+  {
+    "roll": "BC2026011",
+    "uid": 5,
+    "body": "Right-side lift makes a loud metallic clunk and pauses for 3 seconds when decelerating at the 4th floor.",
+    "solution": false,
+    "comment_no": 1,
+    "votes": []
+  },
+  {
+    "roll": "IC2026067",
+    "uid": 5,
+    "body": "Felt it twice today. Door sensor also takes a while to open.",
+    "solution": false,
+    "comment_no": 2,
+    "votes": []
+  },
+  {
+    "roll": "EXT002",
+    "uid": 5,
+    "body": "Lift B has been placed under maintenance lockout. Otis technician is inspecting the guide shoes and levelling sensor today.",
+    "solution": true,
+    "comment_no": 3,
+    "votes": [
+      "BC2026008",
+      "IC2026005",
+      "IC2026029",
+      "IC2026094",
+      "IC2026079",
+      "IC2026062",
+      "IC2026015"
+    ]
+  },
+  {
+    "roll": "IC2026039",
+    "uid": 6,
+    "body": "The LED batten outside 308\u2013310 flickers rapidly after 7 PM, making the corridor hard to walk through.",
+    "solution": false,
+    "comment_no": 1,
+    "votes": []
+  },
+  {
+    "roll": "EXT006",
+    "uid": 6,
+    "body": "Replaced the faulty 20W LED batten and starter chokeless mount.",
+    "solution": true,
+    "comment_no": 2,
+    "votes": [
+      "IC2026018",
+      "BC2026079",
+      "BC2026019",
+      "IC2026033",
+      "BC2026052"
+    ]
+  },
+  {
+    "roll": "BC2026042",
+    "uid": 7,
+    "body": "Wall ethernet jack in room 219 shows no link light on two different laptops and two different Cat6 cables.",
+    "solution": false,
+    "comment_no": 1,
+    "votes": []
+  },
+  {
+    "roll": "EXT008",
+    "uid": 7,
+    "body": "Port 19 on the 2nd floor patch panel was unpatched during rewiring. Re-crimped keystone jack\u2014please test and confirm.",
+    "solution": true,
+    "comment_no": 2,
+    "votes": [
+      "BC2026018",
+      "BC2026038",
+      "IC2026110"
+    ]
+  },
+  {
+    "roll": "IC2026075",
+    "uid": 8,
+    "body": "24x7 reading room split AC #1 is set to 22\u00b0C but blows humid air. Room gets stuffy after 10 PM when full.",
+    "solution": false,
+    "comment_no": 1,
+    "votes": []
+  },
+  {
+    "roll": "BC2026008",
+    "uid": 8,
+    "body": "Agreed, everyone is crowding near AC #2.",
+    "solution": false,
+    "comment_no": 2,
+    "votes": []
+  },
+  {
+    "roll": "IC2026091",
+    "uid": 8,
+    "body": "The filters look completely clogged with dust.",
+    "solution": false,
+    "comment_no": 3,
+    "votes": []
+  },
+  {
+    "roll": "EXT009",
+    "uid": 8,
+    "body": "HVAC team cleaned the indoor evaporator filters and topped up R32 refrigerant. Cooling restored.",
+    "solution": true,
+    "comment_no": 4,
+    "votes": [
+      "IC2026009",
+      "IC2026085",
+      "IC2026019"
+    ]
+  },
+  {
+    "roll": "IC2026019",
+    "uid": 9,
+    "body": "Left-side clamp on Table 2 snapped during yesterday's match so the net sags in the middle.",
+    "solution": false,
+    "comment_no": 1,
+    "votes": []
+  },
+  {
+    "roll": "IC2026006",
+    "uid": 9,
+    "body": "Also the overhead light above Table 2 is slightly dim.",
+    "solution": false,
+    "comment_no": 2,
+    "votes": []
+  },
+  {
+    "roll": "EXT003",
+    "uid": 9,
+    "body": "Installed a new Stag screw-clamp net set on Table 2 from the sports inventory.",
+    "solution": true,
+    "comment_no": 3,
+    "votes": [
+      "BC2026004",
+      "IC2026106",
+      "IC2026049",
+      "IC2026025",
+      "BC2026052",
+      "IC2026112",
+      "IC2026092",
+      "IC2026110",
+      "IC2026107",
+      "BC2026002",
+      "BC2026070",
+      "IC2026014",
+      "BC2026056",
+      "BC2026051"
+    ]
+  },
+  {
+    "roll": "BC2026055",
+    "uid": 10,
+    "body": "The 6A wall socket sparks whenever a laptop charger is plugged in and feels loose inside the modular box.",
+    "solution": false,
+    "comment_no": 1,
+    "votes": []
+  },
+  {
+    "roll": "EXT004",
+    "uid": 10,
+    "body": "Marked high priority. Electrician will replace the 6A socket module and tighten neutral terminal by 5 PM today.",
+    "solution": true,
+    "comment_no": 2,
+    "votes": [
+      "IC2026028",
+      "IC2026064",
+      "IC2026050",
+      "IC2026049"
+    ]
+  },
+  {
+    "roll": "IC2026098",
+    "uid": 11,
+    "body": "During breakfast rush (8:15\u20139:00 AM), the decoction tap drips continuously and floods the drip tray.",
+    "solution": false,
+    "comment_no": 1,
+    "votes": []
+  },
+  {
+    "roll": "EXT007",
+    "uid": 11,
+    "body": "Mess vendor replaced the silicone nozzle gasket and calibrated the dispense valve.",
+    "solution": true,
+    "comment_no": 2,
+    "votes": [
+      "IC2026061",
+      "IC2026043",
+      "IC2026106",
+      "BC2026007",
+      "BC2026006",
+      "IC2026055",
+      "IC2026104",
+      "IC2026016",
+      "IC2026099",
+      "IC2026001",
+      "IC2026101",
+      "IC2026068",
+      "IC2026119",
+      "IC2026074"
+    ]
+  },
+  {
+    "roll": "BC2026061",
+    "uid": 12,
+    "body": "Large tear in the window mesh near the 5th floor landing lets mosquitoes into the entire wing every evening.",
+    "solution": false,
+    "comment_no": 1,
+    "votes": []
+  },
+  {
+    "roll": "IC2026105",
+    "uid": 12,
+    "body": "Same near the 5th floor water cooler window.",
+    "solution": false,
+    "comment_no": 2,
+    "votes": []
+  },
+  {
+    "roll": "EXT010",
+    "uid": 12,
+    "body": "Logged with carpentry & maintenance team for mesh replacement this week.",
+    "solution": false,
+    "comment_no": 3,
+    "votes": []
+  },
+  {
+    "roll": "IC2026044",
+    "uid": 13,
+    "body": "Fan wobbles at speed 4 and 5 and makes a rhythmic clicking sound from the canopy.",
+    "solution": false,
+    "comment_no": 1,
+    "votes": []
+  },
+  {
+    "roll": "EXT006",
+    "uid": 13,
+    "body": "Tightened downrod bolt and replaced worn capacitor. Runs silently now.",
+    "solution": true,
+    "comment_no": 2,
+    "votes": [
+      "IC2026048",
+      "IC2026018"
+    ]
+  },
+  {
+    "roll": "BC2026018",
+    "uid": 14,
+    "body": "The main hostel entry fingerprint scanner takes 5\u20136 tries to read and occasionally freezes on the splash screen.",
+    "solution": false,
+    "comment_no": 1,
+    "votes": []
+  },
+  {
+    "roll": "IC2026060",
+    "uid": 14,
+    "body": "Had to sign the physical register three times this week.",
+    "solution": false,
+    "comment_no": 2,
+    "votes": []
+  },
+  {
+    "roll": "EXT002",
+    "uid": 14,
+    "body": "Cleaned optical sensor glass and pushed firmware reboot. Backup RFID card reader is also enabled.",
+    "solution": true,
+    "comment_no": 3,
+    "votes": [
+      "BC2026027",
+      "IC2026026",
+      "IC2026019",
+      "BC2026020",
+      "IC2026055",
+      "BC2026012",
+      "IC2026068",
+      "IC2026034",
+      "IC2026091",
+      "IC2026018",
+      "IC2026063"
+    ]
+  },
+  {
+    "roll": "IC2026082",
+    "uid": 15,
+    "body": "Running belt hesitates and slips under foot above 10 km/h, which is a safety hazard.",
+    "solution": false,
+    "comment_no": 1,
+    "votes": []
+  },
+  {
+    "roll": "EXT003",
+    "uid": 15,
+    "body": "Temporarily unplugged treadmill #1. Sports vendor scheduled to tension and lubricate the deck belt on Saturday.",
+    "solution": true,
+    "comment_no": 2,
+    "votes": [
+      "IC2026030",
+      "IC2026028",
+      "BC2026075",
+      "BC2026024",
+      "IC2026040",
+      "IC2026070"
+    ]
+  },
+  {
+    "roll": "BC2026034",
+    "uid": 16,
+    "body": "Middle shower cubicle bolt doesn't align with the frame slot so the door cannot be locked from inside.",
+    "solution": false,
+    "comment_no": 1,
+    "votes": []
+  },
+  {
+    "roll": "IC2026049",
+    "uid": 16,
+    "body": "Been like this for 4 days now.",
+    "solution": false,
+    "comment_no": 2,
+    "votes": []
+  },
+  {
+    "roll": "EXT004",
+    "uid": 16,
+    "body": "Carpenter assigned for tomorrow morning round.",
+    "solution": false,
+    "comment_no": 3,
+    "votes": []
+  },
+  {
+    "roll": "IC2026110",
+    "uid": 17,
+    "body": "Rooms 125\u2013130 get -84 dBm signal on campus Wi-Fi; video calls and DOMjudge submissions keep timing out.",
+    "solution": false,
+    "comment_no": 1,
+    "votes": []
+  },
+  {
+    "roll": "IC2026112",
+    "uid": 17,
+    "body": "Can confirm from room 128, have to sit in the corridor for online quizzes.",
+    "solution": false,
+    "comment_no": 2,
+    "votes": []
+  },
+  {
+    "roll": "EXT008",
+    "uid": 17,
+    "body": "IT team surveyed the corridor\u2014AP-104 radio was stuck on 2.4GHz low power. Switched channel width and boosted Tx power; please retest.",
+    "solution": true,
+    "comment_no": 3,
+    "votes": [
+      "BC2026060",
+      "IC2026039",
+      "BC2026022"
+    ]
+  },
+  {
+    "roll": "BC2026070",
+    "uid": 18,
+    "body": "One of the five caster wheels snapped off the hostel-issued chair, making it tilt dangerously.",
+    "solution": false,
+    "comment_no": 1,
+    "votes": []
+  },
+  {
+    "roll": "EXT005",
+    "uid": 18,
+    "body": "Swapped with a spare chair from hostel store. Damaged chair sent for base replacement.",
+    "solution": true,
+    "comment_no": 2,
+    "votes": [
+      "BC2026032",
+      "BC2026024"
+    ]
+  },
+  {
+    "roll": "IC2026027",
+    "uid": 19,
+    "body": "During yesterday's BESCOM outage at 11:30 PM, hostel lights and Wi-Fi routers stayed off for almost 3 minutes before the generator kicked in.",
+    "solution": false,
+    "comment_no": 1,
+    "votes": []
+  },
+  {
+    "roll": "BC2026029",
+    "uid": 19,
+    "body": "Lost unsaved work on the lab VM when the router rebooted.",
+    "solution": false,
+    "comment_no": 2,
+    "votes": []
+  },
+  {
+    "roll": "EXT010",
+    "uid": 19,
+    "body": "AMF panel battery was weak, delaying auto-crank. Replaced the 12V starter battery\u2014switchover is back to ~15 seconds.",
+    "solution": true,
+    "comment_no": 3,
+    "votes": [
+      "BC2026063",
+      "IC2026028",
+      "IC2026099",
+      "IC2026010"
+    ]
+  },
+  {
+    "roll": "IC2026006",
+    "uid": 16,
+    "body": "I am root",
+    "solution": false,
+    "comment_no": 4,
+    "votes": []
+  },
+  {
+    "roll": "IC2026006",
+    "uid": 16,
+    "body": "gUYS i am xi jing ping",
+    "solution": false,
+    "comment_no": 5,
+    "votes": []
+  },
+  {
+    "roll": "IC2026006",
+    "uid": 16,
+    "body": "hwllo",
+    "solution": true,
+    "comment_no": 6,
+    "votes": []
+  },
+  {
+    "roll": "IC2026006",
+    "uid": 16,
+    "body": "g                       g",
+    "solution": false,
+    "comment_no": 7,
+    "votes": []
+  },
+  {
+    "roll": "IC2026006",
+    "uid": 16,
+    "body": "\\u200B",
+    "solution": false,
+    "comment_no": 8,
+    "votes": []
+  },
+  {
+    "roll": "IC2026002",
+    "uid": 0,
+    "body": "\u200b\u200b\u200b\u200b\u200b",
+    "solution": false,
+    "comment_no": 5,
+    "votes": []
+  },
+  {
+    "roll": "IC2026006",
+    "uid": 1,
+    "body": "Felt cute might crash later :)",
+    "solution": false,
+    "comment_no": 1,
+    "votes": []
+  },
+  {
+    "roll": "IC2026006",
+    "uid": 19,
+    "body": "hello guys i am in the lift. @vikas kp please get me out. im scared",
+    "solution": false,
+    "comment_no": 4,
+    "votes": []
+  },
+  {
+    "roll": "BC2026001",
+    "uid": 20,
+    "body": "iuyftoutdkutr",
+    "solution": false,
+    "comment_no": 1,
+    "votes": []
+  },
+  {
+    "roll": "BC2026001",
+    "uid": 20,
+    "body": "ngrsjy",
+    "solution": false,
+    "comment_no": 2,
+    "votes": []
+  }
+]

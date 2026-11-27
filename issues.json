@@ -1,0 +1,633 @@
+[
+  {
+    "uid": 0,
+    "author": "IC2026006",
+    "title": "Readywire not working",
+    "body": "Readywire captive portal is timing out on 3rd floor Bhaskara block since 9 PM. Both Wi-Fi and LAN drop packets every few minutes.",
+    "status": "open",
+    "subs": [
+      "IC2026006",
+      "IC2026001",
+      "BC2026049",
+      "IC2026031",
+      "IC2026009",
+      "BC2026076",
+      "IC2026073",
+      "IC2026065",
+      "IC2026060",
+      "IC2026038",
+      "IC2026029",
+      "BC2026059",
+      "BC2026024",
+      "IC2026025",
+      "BC2026036",
+      "IC2026112",
+      "IC2026011",
+      "IC2026010",
+      "IC2026026",
+      "IC2026058",
+      "IC2026062",
+      "BC2026014",
+      "BC2026039",
+      "BC2026078",
+      "EXT009"
+    ],
+    "tags": [
+      "wifi"
+    ]
+  },
+  {
+    "uid": 1,
+    "author": "IC2026014",
+    "title": "Hot water geyser tripping in Bhaskara 2nd floor",
+    "body": "The solar + electric backup geyser in the 2nd floor east washroom trips the MCB within 2 minutes of switching on.",
+    "status": "open",
+    "subs": [
+      "IC2026014",
+      "IC2026111",
+      "IC2026090",
+      "IC2026073",
+      "IC2026041",
+      "IC2026057",
+      "IC2026089",
+      "IC2026028",
+      "IC2026025",
+      "IC2026100",
+      "IC2026026",
+      "IC2026094",
+      "IC2026091",
+      "BC2026038",
+      "IC2026069",
+      "IC2026012",
+      "BC2026071",
+      "BC2026001",
+      "EXT007"
+    ],
+    "tags": [
+      "water",
+      "electricity"
+    ]
+  },
+  {
+    "uid": 2,
+    "author": "BC2026029",
+    "title": "Washing machine #2 showing E2 drain error",
+    "body": "Laundry room machine #2 on the ground floor stops mid-rinse with an E2 error and leaves water standing in the drum.",
+    "status": "open",
+    "subs": [
+      "BC2026029",
+      "BC2026042",
+      "IC2026094",
+      "BC2026031",
+      "IC2026050",
+      "BC2026065",
+      "IC2026018",
+      "IC2026012",
+      "BC2026054",
+      "IC2026059",
+      "IC2026075",
+      "IC2026021",
+      "IC2026060",
+      "IC2026026",
+      "IC2026099",
+      "IC2026072",
+      "IC2026119",
+      "BC2026046",
+      "IC2026095",
+      "IC2026042",
+      "IC2026096",
+      "IC2026092",
+      "IC2026054",
+      "BC2026056",
+      "IC2026069",
+      "BC2026050",
+      "IC2026019",
+      "BC2026039",
+      "BC2026063",
+      "IC2026044",
+      "BC2026019",
+      "EXT003"
+    ],
+    "tags": [
+      "water",
+      "cleaning",
+      "maintenance"
+    ]
+  },
+  {
+    "uid": 3,
+    "author": "IC2026052",
+    "title": "Water cooler on 4th floor dispensing warm water",
+    "body": "The Kent cooler near room 412 has been dispensing room-temperature water since Tuesday and the filter indicator is blinking red.",
+    "status": "open",
+    "subs": [
+      "IC2026052",
+      "IC2026060",
+      "IC2026009",
+      "IC2026082",
+      "IC2026105",
+      "IC2026070",
+      "IC2026017",
+      "IC2026056",
+      "BC2026029",
+      "BC2026068",
+      "BC2026078",
+      "BC2026074",
+      "BC2026052",
+      "BC2026011",
+      "IC2026104",
+      "BC2026049",
+      "BC2026001",
+      "IC2026037",
+      "IC2026069",
+      "IC2026036",
+      "IC2026065",
+      "BC2026027",
+      "BC2026021",
+      "BC2026062",
+      "BC2026033",
+      "IC2026112",
+      "BC2026056",
+      "EXT006",
+      "EXT004"
+    ],
+    "tags": [
+      "water",
+      "maintenance"
+    ]
+  },
+  {
+    "uid": 4,
+    "author": "IC2026001",
+    "title": "Flush valve leaking continuously in B-block 1st floor",
+    "body": "Stall #3 flush handle in 1st floor washroom is stuck halfway and water has been running nonstop since last night.",
+    "status": "closed",
+    "subs": [
+      "IC2026001",
+      "IC2026014",
+      "IC2026030",
+      "IC2026041",
+      "BC2026044",
+      "IC2026042",
+      "BC2026059",
+      "IC2026111",
+      "BC2026036"
+    ],
+    "tags": [
+      "water",
+      "cleaning"
+    ]
+  },
+  {
+    "uid": 5,
+    "author": "BC2026011",
+    "title": "Elevator B jerking between 3rd and 4th floor",
+    "body": "Right-side lift makes a loud metallic clunk and pauses for 3 seconds when decelerating at the 4th floor.",
+    "status": "open",
+    "subs": [
+      "BC2026011",
+      "BC2026002",
+      "BC2026019",
+      "IC2026065",
+      "BC2026025",
+      "IC2026003",
+      "BC2026059",
+      "BC2026069",
+      "IC2026030",
+      "BC2026075",
+      "BC2026021",
+      "IC2026069",
+      "BC2026049",
+      "IC2026089",
+      "IC2026029",
+      "IC2026076",
+      "IC2026113",
+      "IC2026041",
+      "IC2026119",
+      "IC2026001",
+      "IC2026068",
+      "BC2026012",
+      "IC2026046",
+      "BC2026013",
+      "IC2026028",
+      "BC2026044",
+      "IC2026077",
+      "BC2026048",
+      "BC2026057",
+      "BC2026039",
+      "IC2026051",
+      "IC2026040",
+      "IC2026097",
+      "IC2026042",
+      "BC2026022",
+      "EXT010"
+    ],
+    "tags": [
+      "electricity",
+      "maintenance"
+    ]
+  },
+  {
+    "uid": 6,
+    "author": "IC2026039",
+    "title": "Corridor tubelight flickering outside room 308",
+    "body": "The LED batten outside 308\u2013310 flickers rapidly after 7 PM, making the corridor hard to walk through.",
+    "status": "closed",
+    "subs": [
+      "IC2026039",
+      "IC2026063",
+      "BC2026029",
+      "IC2026021",
+      "IC2026022",
+      "BC2026072"
+    ],
+    "tags": [
+      "electricity"
+    ]
+  },
+  {
+    "uid": 7,
+    "author": "BC2026042",
+    "title": "LAN port dead in room 219",
+    "body": "Wall ethernet jack in room 219 shows no link light on two different laptops and two different Cat6 cables.",
+    "status": "open",
+    "subs": [
+      "BC2026042",
+      "BC2026004",
+      "BC2026023",
+      "IC2026043"
+    ],
+    "tags": [
+      "wifi",
+      "maintenance"
+    ]
+  },
+  {
+    "uid": 8,
+    "author": "IC2026075",
+    "title": "Study room AC not cooling properly",
+    "body": "24x7 reading room split AC #1 is set to 22\u00b0C but blows humid air. Room gets stuffy after 10 PM when full.",
+    "status": "open",
+    "subs": [
+      "IC2026075",
+      "IC2026055",
+      "BC2026022",
+      "BC2026071",
+      "BC2026061",
+      "IC2026052",
+      "BC2026067",
+      "IC2026081",
+      "IC2026105",
+      "BC2026056",
+      "BC2026051",
+      "IC2026098",
+      "IC2026116",
+      "BC2026016",
+      "IC2026119",
+      "IC2026031",
+      "IC2026064",
+      "IC2026058",
+      "IC2026017",
+      "IC2026089",
+      "IC2026006",
+      "BC2026034",
+      "BC2026025",
+      "IC2026059",
+      "BC2026059",
+      "IC2026057",
+      "IC2026002",
+      "IC2026019",
+      "BC2026045",
+      "EXT004"
+    ],
+    "tags": [
+      "electricity",
+      "maintenance"
+    ]
+  },
+  {
+    "uid": 9,
+    "author": "IC2026019",
+    "title": "TT room net clamp broken on Table 2",
+    "body": "Left-side clamp on Table 2 snapped during yesterday's match so the net sags in the middle.",
+    "status": "closed",
+    "subs": [
+      "IC2026019",
+      "BC2026015",
+      "IC2026062",
+      "IC2026073",
+      "BC2026056",
+      "BC2026008",
+      "IC2026056",
+      "BC2026022",
+      "IC2026035",
+      "BC2026070",
+      "BC2026030",
+      "BC2026031",
+      "BC2026005",
+      "IC2026064"
+    ],
+    "tags": [
+      "sports",
+      "maintenance"
+    ]
+  },
+  {
+    "uid": 10,
+    "author": "BC2026055",
+    "title": "Power socket sparking near bed B in room 404",
+    "body": "The 6A wall socket sparks whenever a laptop charger is plugged in and feels loose inside the modular box.",
+    "status": "open",
+    "subs": [
+      "BC2026055",
+      "BC2026049",
+      "IC2026026",
+      "IC2026016",
+      "IC2026105"
+    ],
+    "tags": [
+      "electricity"
+    ]
+  },
+  {
+    "uid": 11,
+    "author": "IC2026098",
+    "title": "Mess filter coffee dispenser overflowing",
+    "body": "During breakfast rush (8:15\u20139:00 AM), the decoction tap drips continuously and floods the drip tray.",
+    "status": "closed",
+    "subs": [
+      "IC2026098",
+      "BC2026021",
+      "IC2026118",
+      "IC2026036",
+      "IC2026111",
+      "IC2026047",
+      "IC2026072",
+      "BC2026002",
+      "IC2026064",
+      "IC2026020",
+      "IC2026117",
+      "BC2026024",
+      "IC2026026",
+      "IC2026013",
+      "BC2026051",
+      "BC2026022",
+      "EXT002"
+    ],
+    "tags": [
+      "mess",
+      "cleaning"
+    ]
+  },
+  {
+    "uid": 12,
+    "author": "BC2026061",
+    "title": "Mosquito mesh torn on 5th floor stairwell window",
+    "body": "Large tear in the window mesh near the 5th floor landing lets mosquitoes into the entire wing every evening.",
+    "status": "open",
+    "subs": [
+      "BC2026061",
+      "IC2026110",
+      "BC2026063",
+      "BC2026072",
+      "BC2026025",
+      "BC2026053",
+      "BC2026068",
+      "BC2026007",
+      "IC2026040",
+      "IC2026049",
+      "IC2026076",
+      "IC2026056",
+      "IC2026015",
+      "BC2026031",
+      "BC2026074",
+      "BC2026021",
+      "IC2026016",
+      "BC2026077",
+      "IC2026081",
+      "IC2026013",
+      "BC2026032",
+      "EXT009",
+      "EXT010"
+    ],
+    "tags": [
+      "cleaning",
+      "maintenance"
+    ]
+  },
+  {
+    "uid": 13,
+    "author": "IC2026044",
+    "title": "Ceiling fan making loud clicking noise in room 112",
+    "body": "Fan wobbles at speed 4 and 5 and makes a rhythmic clicking sound from the canopy.",
+    "status": "closed",
+    "subs": [
+      "IC2026044",
+      "IC2026041",
+      "IC2026015"
+    ],
+    "tags": [
+      "electricity",
+      "maintenance"
+    ]
+  },
+  {
+    "uid": 14,
+    "author": "BC2026018",
+    "title": "Biometric attendance scanner unresponsive at Extension gate",
+    "body": "The main hostel entry fingerprint scanner takes 5\u20136 tries to read and occasionally freezes on the splash screen.",
+    "status": "open",
+    "subs": [
+      "BC2026018",
+      "BC2026036",
+      "IC2026018",
+      "BC2026057",
+      "IC2026061",
+      "IC2026105",
+      "IC2026031",
+      "BC2026029",
+      "IC2026064",
+      "BC2026032",
+      "BC2026080",
+      "IC2026011",
+      "BC2026042",
+      "IC2026021",
+      "IC2026109",
+      "BC2026053",
+      "BC2026033",
+      "BC2026028",
+      "BC2026016",
+      "IC2026081",
+      "IC2026067",
+      "IC2026053",
+      "BC2026056",
+      "BC2026061",
+      "IC2026062",
+      "IC2026068",
+      "IC2026103",
+      "IC2026034",
+      "BC2026050",
+      "IC2026077",
+      "IC2026120",
+      "BC2026078",
+      "IC2026019",
+      "EXT008",
+      "EXT001"
+    ],
+    "tags": [
+      "security",
+      "electricity"
+    ]
+  },
+  {
+    "uid": 15,
+    "author": "IC2026082",
+    "title": "Gym treadmill #1 belt slipping at >10 km/h",
+    "body": "Running belt hesitates and slips under foot above 10 km/h, which is a safety hazard.",
+    "status": "open",
+    "subs": [
+      "IC2026082",
+      "IC2026097",
+      "IC2026073",
+      "IC2026041",
+      "IC2026116",
+      "BC2026023",
+      "BC2026065",
+      "IC2026078",
+      "BC2026040",
+      "BC2026052",
+      "BC2026019",
+      "IC2026003",
+      "BC2026055",
+      "BC2026025",
+      "IC2026077",
+      "EXT003"
+    ],
+    "tags": [
+      "sports",
+      "maintenance"
+    ]
+  },
+  {
+    "uid": 16,
+    "author": "BC2026034",
+    "title": "Bathroom door latch broken in 3rd floor common washroom",
+    "body": "Middle shower cubicle bolt doesn't align with the frame slot so the door cannot be locked from inside.",
+    "status": "open",
+    "subs": [
+      "BC2026034",
+      "IC2026073",
+      "BC2026038",
+      "IC2026054",
+      "BC2026068",
+      "IC2026089",
+      "IC2026053",
+      "BC2026060",
+      "BC2026046",
+      "IC2026068",
+      "BC2026012",
+      "BC2026008"
+    ],
+    "tags": [
+      "water",
+      "maintenance"
+    ]
+  },
+  {
+    "uid": 17,
+    "author": "IC2026110",
+    "title": "Wi-Fi dead zone in 1st floor south corner rooms",
+    "body": "Rooms 125\u2013130 get -84 dBm signal on campus Wi-Fi; video calls and DOMjudge submissions keep timing out.",
+    "status": "open",
+    "subs": [
+      "IC2026110",
+      "IC2026065",
+      "IC2026014",
+      "IC2026024",
+      "BC2026046",
+      "IC2026111",
+      "IC2026071",
+      "IC2026012",
+      "IC2026001",
+      "IC2026086",
+      "IC2026034",
+      "BC2026048",
+      "IC2026068",
+      "IC2026042",
+      "BC2026075",
+      "IC2026117",
+      "BC2026025",
+      "BC2026065",
+      "IC2026112",
+      "EXT002"
+    ],
+    "tags": [
+      "wifi"
+    ]
+  },
+  {
+    "uid": 18,
+    "author": "BC2026070",
+    "title": "Broken study chair caster wheel in room 315",
+    "body": "One of the five caster wheels snapped off the hostel-issued chair, making it tilt dangerously.",
+    "status": "closed",
+    "subs": [
+      "BC2026070",
+      "IC2026010"
+    ],
+    "tags": [
+      "maintenance"
+    ]
+  },
+  {
+    "uid": 19,
+    "author": "IC2026027",
+    "title": "DG power backup switchover takes over 2 minutes",
+    "body": "During yesterday's BESCOM outage at 11:30 PM, hostel lights and Wi-Fi routers stayed off for almost 3 minutes before the generator kicked in.",
+    "status": "open",
+    "subs": [
+      "IC2026027",
+      "IC2026039",
+      "IC2026113",
+      "IC2026034",
+      "IC2026011",
+      "IC2026080",
+      "IC2026096",
+      "BC2026077",
+      "IC2026094",
+      "IC2026055",
+      "BC2026059",
+      "IC2026065",
+      "BC2026055",
+      "IC2026028",
+      "IC2026093",
+      "BC2026027",
+      "IC2026107",
+      "BC2026042",
+      "IC2026041",
+      "IC2026062",
+      "IC2026043",
+      "IC2026047",
+      "IC2026108",
+      "IC2026007",
+      "BC2026070",
+      "IC2026087",
+      "EXT004",
+      "EXT005"
+    ],
+    "tags": [
+      "electricity"
+    ]
+  },
+  {
+    "uid": 20,
+    "author": "BC2026001",
+    "title": "jydrhyr",
+    "body": "iuyftoutdkutr",
+    "status": "open",
+    "tags": [],
+    "subs": [
+      "BC2026001"
+    ]
+  }
+]
